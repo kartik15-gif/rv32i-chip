@@ -1,0 +1,14 @@
+# Simulation output
+*.vcd
+*.fst
+*.vvp
+a.out
+obj_dir/
+sim_build/
+results.xml
+__pycache__/
+*.pyc
+
+# Build and tool logs
+build/
+*.log
